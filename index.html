@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="Maquette de l'assistant de La Souricière.">
+    <title>L'assistant Souris — La Souricière</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="La Souricière, accueil">
+          <span class="brand-mark" aria-hidden="true">s.</span>
+          <span>la souricière</span>
+        </a>
+        <span class="demo-label"><span aria-hidden="true"></span> Maquette interactive</span>
+      </header>
+
+      <section class="assistant-card" aria-labelledby="assistant-title">
+        <div class="intro">
+          <div class="avatar avatar-large" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img">
+              <circle class="avatar-bg" cx="60" cy="60" r="60"/>
+              <path class="ear" d="M29 36 22 17c-2-6 4-11 10-7l19 15M91 36l7-19c2-6-4-11-10-7L69 25"/>
+              <circle class="ear-inner" cx="32" cy="20" r="7"/>
+              <circle class="ear-inner" cx="88" cy="20" r="7"/>
+              <ellipse class="face" cx="60" cy="61" rx="38" ry="37"/>
+              <path class="hair" d="M25 51c2-25 16-38 36-38 17 0 31 12 35 33-10-5-17-12-20-20-9 12-27 21-51 25Z"/>
+              <ellipse class="eye" cx="46" cy="60" rx="3" ry="4"/>
+              <ellipse class="eye" cx="74" cy="60" rx="3" ry="4"/>
+              <path class="snout" d="M49 73c6-5 16-5 22 0-2 8-7 12-11 12s-9-4-11-12Z"/>
+              <path class="smile" d="M55 86c3 3 7 3 10 0"/>
+              <circle class="cheek" cx="34" cy="72" r="6"/>
+              <circle class="cheek" cx="86" cy="72" r="6"/>
+              <path class="apron" d="M34 104c4-12 13-18 26-18s22 6 26 18"/>
+              <path class="apron-line" d="M60 88v16m-16-9 8 3m24-3-8 3"/>
+            </svg>
+            <span class="avatar-sparkle sparkle-one" aria-hidden="true">✦</span>
+            <span class="avatar-sparkle sparkle-two" aria-hidden="true">✦</span>
+          </div>
+          <div class="intro-copy">
+            <p class="eyebrow">VOTRE PETIT COUP DE POUCE</p>
+            <h1 id="assistant-title">Bonjour, moi c’est Souris !</h1>
+            <p>Je suis là pour vous aider à trouver votre prochain repas préféré.</p>
+            <span class="status"><span aria-hidden="true"></span> Prête à papoter</span>
+          </div>
+        </div>
+
+        <div class="chat">
+          <div class="chat-heading">
+            <div>
+              <h2>On vous écoute</h2>
+              <p>Une question sur le menu ou la livraison ?</p>
+            </div>
+            <span class="demo-pill">Démo · réponses simulées</span>
+          </div>
+
+          <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions">
+            <article class="message assistant-message">
+              <div class="message-avatar" aria-hidden="true">s.</div>
+              <div class="bubble">
+                <p>Coucou ! 🐭 Qu’est-ce qui vous ferait plaisir aujourd’hui ?</p>
+                <time>À l’instant</time>
+              </div>
+            </article>
+          </div>
+
+          <div class="suggestions" aria-label="Suggestions de questions">
+            <button type="button" class="suggestion">Qu’est-ce qu’on mange ?</button>
+            <button type="button" class="suggestion">Où est ma commande ?</button>
+            <button type="button" class="suggestion">Quels sont les délais ?</button>
+          </div>
+
+          <form class="composer" id="chat-form">
+            <label class="sr-only" for="message-input">Votre message</label>
+            <input id="message-input" name="message" type="text" placeholder="Écrivez votre message…" autocomplete="off" maxlength="500" required>
+            <button class="send-button" type="submit" aria-label="Envoyer le message">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7.2 18-3.9-7.8L2 9.3 21 3Zm0 0L9.9 13.2"/></svg>
+            </button>
+          </form>
+          <p class="prototype-note">Prototype visuel — cette conversation n’est pas connectée à ChatGPT.</p>
+        </div>
+      </section>
+      <footer>Un bon repas, ça commence par une bonne idée. <span>♥</span></footer>
+    </main>
+  </body>
+</html>
